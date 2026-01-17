@@ -1,0 +1,20 @@
+{
+  "members": [
+    {
+      "text": "Alice",
+      "fieldName": "Member1"
+    }
+  ],
+  "agendaItems": [
+    {
+      "text": "Review Q1",
+      "fieldName": "Agenda1"
+    }
+  ],
+  "actionItems": [
+    {
+      "text": "Update roadmap",
+      "fieldName": "Action1"
+    }
+  ]
+}

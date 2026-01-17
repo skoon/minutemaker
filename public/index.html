@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MinuteMaker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⏱️</text></svg>">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>MinuteMaker</h1>
+            <p>Capture your meeting effectively.</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Members</h2>
+                <div class="input-group">
+                    <input type="text" id="member-input" placeholder="Member name (e.g. Alice)" autocomplete="off">
+                    <input type="text" id="member-field-input" placeholder="PDF Field (e.g. Member1)" autocomplete="off"
+                        class="field-input">
+                    <button id="add-member-btn" class="icon-btn" aria-label="Add member">+</button>
+                </div>
+                <ul id="members-list" class="tag-list"></ul>
+            </section>
+
+            <section class="card">
+                <h2>Agenda Items</h2>
+                <div class="input-group">
+                    <input type="text" id="agenda-input" placeholder="Agenda item..." autocomplete="off">
+                    <input type="text" id="agenda-field-input" placeholder="PDF Field (e.g. Agenda1)" autocomplete="off"
+                        class="field-input">
+                    <button id="add-agenda-btn" class="icon-btn" aria-label="Add agenda item">+</button>
+                </div>
+                <ul id="agenda-list" class="item-list"></ul>
+            </section>
+
+            <section class="card">
+                <h2>Action Items</h2>
+                <div class="input-group">
+                    <input type="text" id="action-input" placeholder="Action item..." autocomplete="off">
+                    <input type="text" id="action-field-input" placeholder="PDF Field (e.g. Action1)" autocomplete="off"
+                        class="field-input">
+                    <button id="add-action-btn" class="icon-btn" aria-label="Add action item">+</button>
+                </div>
+                <ul id="action-list" class="item-list"></ul>
+            </section>
+
+            <div class="actions">
+                <button id="save-btn" class="primary-btn">Save Minutes</button>
+            </div>
+            <div id="status-message" class="status-message hidden"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
